@@ -1,0 +1,33 @@
+﻿@model IEnumerable<_2380600634_HoDacHiep_BTVNBUOI6.Models.Category>
+
+@{
+    ViewData["Title"] = "Danh mục sản phẩm";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3 text-primary">Danh Mục Sản Phẩm</h2>
+
+    <p class="text-muted">Dưới đây là các loại sản phẩm hiện có trong hệ thống:</p>
+
+    <table class="table table-bordered table-striped table-hover mt-3 shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th style="width: 30%;">Mã Danh Mục (ID)</th>
+                <th>Tên Loại Sản Phẩm</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var category in Model)
+            {
+                <tr>
+                    <td><strong>@category.Id</strong></td>
+                    <td>
+                        <span class="badge bg-info text-dark p-2" style="font-size: 0.95em;">
+                            @category.Name
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

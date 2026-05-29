@@ -1,0 +1,24 @@
+﻿@model _2380600634_HoDacHiep_BTVNBUOI6.Models.Product
+
+<h2>Product Details</h2>
+
+<div>
+    <h4>Name: @Model.Name</h4>
+    <h4>Price: @Model.Price</h4>
+    <h4>Description: @Model.Description</h4>
+
+    @if (!string.IsNullOrEmpty(Model.ImageUrl))
+    {
+        <img src="@Model.ImageUrl" alt="Product Image" style="width: 300px; height: auto; display: block; margin-bottom: 10px;" />
+    }
+
+    @if (Model.Images != null && Model.Images.Count > 0)
+    {
+        foreach (var img in Model.Images)
+        {
+            <img src="@img.Url" alt="Additional Image" style="width: 150px; height: auto; margin-right: 5px;" />
+        }
+    }
+</div>
+
+<a asp-action="Index" class="btn btn-primary mt-3">Back to List</a>

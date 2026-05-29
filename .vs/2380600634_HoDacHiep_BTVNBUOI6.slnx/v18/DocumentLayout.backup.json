@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\areas\\identity\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:areas\\identity\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\areas\\identity\\pages\\account\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:areas\\identity\\pages\\account\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\2380600634_hodachiep_btvnbuoi6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:2380600634_hodachiep_btvnbuoi6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Migrations\\20260529034316_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260529034316_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|d:\\hutech\\laptrinhweb\\2380600634_hodachiep_btvnbuoi6\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{100ED7C6-B7EF-47FB-9670-6907A7D78BC2}|2380600634_HoDacHiep_BTVNBUOI6.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Display.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Display.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Display.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Display.cshtml",
+              "RelativeToolTip": "Views\\Product\\Display.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:11:35.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:11:29.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Update.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:11:20.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Delete.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:11:02.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Add.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:10:18.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:10:15.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Index.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:10:04.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:10:13.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:08:01.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:07:41.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:04:08.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfirmEmail.cshtml.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:01:14.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccessDenied.cshtml.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:01:11.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:00:43.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:56:22.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:33:55.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EFProductRepository.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\EFProductRepository.cs",
+              "RelativeToolTip": "Repositories\\EFProductRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:36:49.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "2380600634_HoDacHiep_BTVNBUOI6",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\2380600634_HoDacHiep_BTVNBUOI6.csproj",
+              "RelativeDocumentMoniker": "2380600634_HoDacHiep_BTVNBUOI6.csproj",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\2380600634_HoDacHiep_BTVNBUOI6.csproj",
+              "RelativeToolTip": "2380600634_HoDacHiep_BTVNBUOI6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-29T03:29:21.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwDIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T03:44:13.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260529034316_InitialCreate.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Migrations\\20260529034316_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260529034316_InitialCreate.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Migrations\\20260529034316_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260529034316_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:43:16.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:33:08.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EFCategoryRepository.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\EFCategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EFCategoryRepository.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\EFCategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\EFCategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:37:19.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICategoryRepository.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:37:04.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IProductRepository.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:36:29.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-29T03:33:28.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Models\\ProductImage.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\ProductImage.cs",
+              "RelativeToolTip": "Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:32:47.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:32:29.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\HUTECH\\LapTrinhWeb\\2380600634_HoDacHiep_BTVNBUOI6\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T03:32:10.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

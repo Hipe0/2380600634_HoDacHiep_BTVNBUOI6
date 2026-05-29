@@ -1,0 +1,67 @@
+﻿@model _2380600634_HoDacHiep_BTVNBUOI6.Models.Product
+
+<h2>Edit Product</h2>
+
+<form asp-action="Update" enctype="multipart/form-data">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-2">
+        <label asp-for="Price"></label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-2 mb-3">
+        <label asp-for="Description"></label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-2 mb-3">
+        <label asp-for="CategoryId">Category</label>
+        <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control"></select>
+    </div>
+
+    <div class="form-group mt-3 p-3" style="border: 1px dashed #ccc; border-radius: 5px;">
+        <label><strong>Main Image (Ảnh đại diện)</strong></label>
+
+        @if (!string.IsNullOrEmpty(Model.ImageUrl))
+        {
+            <div class="mb-2 mt-2">
+                <img src="@Model.ImageUrl" alt="Current Image" style="height: 100px; width: auto; object-fit: cover; border-radius: 5px;" />
+                <span class="text-muted d-block" style="font-size: 0.85em;">(Ảnh hiện tại)</span>
+            </div>
+        }
+
+        <input type="file" name="frontImage" class="form-control mt-2" />
+        <small class="text-danger d-block mt-1">* Bỏ trống nếu bạn muốn giữ nguyên ảnh cũ.</small>
+    </div>
+
+    <div class="form-group mt-3 mb-4 p-3" style="border: 1px dashed #ccc; border-radius: 5px;">
+        <label><strong>Additional Images (Các ảnh phụ)</strong></label>
+
+        @if (Model.Images != null && Model.Images.Count > 0)
+        {
+            <div class="mb-2 mt-2 d-flex flex-wrap gap-2">
+                @foreach (var img in Model.Images)
+                {
+                    <img src="@img.Url" alt="Additional" style="height: 80px; width: auto; object-fit: cover; border-radius: 5px;" />
+                }
+            </div>
+            <span class="text-muted d-block" style="font-size: 0.85em;">(Các ảnh phụ hiện tại)</span>
+        }
+
+        <input type="file" name="otherImages" multiple class="form-control mt-2" />
+        <small class="text-danger d-block mt-1">* Chọn danh sách ảnh mới sẽ ghi đè toàn bộ ảnh phụ cũ. Bỏ trống nếu muốn giữ nguyên.</small>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
